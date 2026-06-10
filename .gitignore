@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+conda/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/NEU-DET/
+data/raw/
+data/processed/
+
+# Model weights
+results/weights/*.pt
+results/weights/*.onnx
+results/weights/*.engine
+*.pth
+
+# Logs
+runs/
+logs/
+wandb/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results images
+results/demo/
+results/figures/
+
+# Config overrides
+configs/local_*.yaml
